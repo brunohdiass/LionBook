@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LionBook - Cadastro de Livros</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+
+    <div class="Cabeçalho"> 
+        <!-- Cabeçalho -->
+        <header class="header">
+            <img src="../Vector.jpg" alt="Logo LionBook" class="logo-header">
+            <h1 class="titulo-header">LIONBOOK - CADASTRO </h1>
+        
+      </header>
+    </div>
+
+  <div class="cadastro-container">
+
+    <!-- Cabeçalho -->
+    <header class="header">
+      
+      <h1 class="titulo-header">Cadastrar Livro</h1>
+    </header>
+
+    <!-- Formulário de Cadastro -->
+    <form id="cadastroForm" class="cadastro-form">
+      <input type="text" id="titulo" placeholder="Título do Livro" required>
+      <input type="number" id="quantidade" placeholder="Quantidade" min="1" required>
+      <input type="text" id="isbn" placeholder="ISBN" required>
+      <input type="date" id="dataPublicacao" required>
+      
+      <div class="botoes-cadastro">
+        <button type="submit">CADASTRAR</button>
+        <button type="button" id="cancelarBtn">CANCELAR</button>
+      </div>
+    </form>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LionBook - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+    <div class="Cabeçalho"> 
+        <!-- Cabeçalho -->
+        <header class="header">
+            <img src="../Vector.jpg" alt="Logo LionBook" class="logo-header">
+            <h1 class="titulo-header">LIONBOOK <span id="welcomeUser"></span></h1>
+        
+      </header>
+    </div>
+
+  <div class="home-container">
+
+    
+    <button id="logoutBtn" class="logout-btn">SAIR</button>
+    <!-- Botões -->
+    <div class="botoes">
+      <button id="novoLivroBtn">NOVO LIVRO</button>
+      <button id="estoqueBtn">ESTOQUE</button>
+    </div>
+
+    <!-- Tabela de Livros -->
+    <table class="tabela">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>TÍTULO</th>
+          <th>QUANTIDADE</th>
+          <th>ISBN</th>
+          <th>DATA PUBLICAÇÃO</th>
+          <th>AÇÃO</th>
+        </tr>
+      </thead>
+      <tbody id="tabelaLivrosBody">
+        <!-- Livros serão carregados via JavaScript -->
+      </tbody>
+    </table>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
